@@ -28,5 +28,6 @@ class Client{
             obj.display();
 
         }
+        System.out.println("j");
     } 
 }
